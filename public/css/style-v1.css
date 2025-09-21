@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+     min-height: 100vh;
+     height: 100%;
+     clear: both;
+     content: "";
+     box-sizing: border-box;
+     background-image: url("../images/pexels-adrien-olichon-1257089-3137068.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     font-family: 'Inter', sans-serif;
+}
+
+.wrapper {
+     min-height: 100vh;
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+
+}
+main {
+     /* margin-top: 47px; */
+     min-height: calc(100vh - 107.625px);
+     height: 100%;
+     background-color: #ffeff5;
+     backdrop-filter: blur(4px);
+     -webkit-backdrop-filter: blur(4px);
+     -ms-backdrop-filter: blur(4px);
+     -o-backdrop-filter: blur(4px);
+     -moz-backdrop-filter: blur(4px);
+}
+.section-container {
+     background-color: #fff;
+     backdrop-filter: blur(10px);
+     -webkit-backdrop-filter: blur(10px);
+     -ms-backdrop-filter: blur(10px);
+     -o-backdrop-filter: blur(10px);
+     -moz-backdrop-filter: blur(10px);
+     border-bottom: 1px solid black;
+     overflow: hidden;
+}
+
+.section-container-dark {
+     background-color: #fff;
+     backdrop-filter: blur(10px);
+     -webkit-backdrop-filter: blur(10px);
+     -ms-backdrop-filter: blur(10px);
+     -o-backdrop-filter: blur(10px);
+     -moz-backdrop-filter: blur(10px);
+     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header {
+     z-index: 1;
+}
+
+/* button {
+     background-color: #28a745;
+
+     color: white;
+     border: none;
+     padding: 10px 20px;
+     border-radius: 5px;
+     font-size: 16px;
+     transition: all 0.3s ease-in-out;
+} */
+
+/* button:hover {
+     background-color: #218838;
+     transform: scale(1.05);
+} */
+
+.btn {
+     padding: 9px 15px;
+     border-radius: 50px;
+     -webkit-border-radius: 50px;
+     -moz-border-radius: 50px;
+     -ms-border-radius: 50px;
+     -o-border-radius: 50px;
+}
+
+.btn-success {
+     background-color: #f5ff61;
+     color: black;
+     border-color: black;
+}
+
+.col-lg-6 img {
+     margin-right: 20px;
+     /* Add space between text and image */
+}
+
+.doc-image-container {
+
+     /* overflow-x: hidden; */
+}
+
+#doc-image {
+     position: relative;
+     animation: animateDocImage 1s forwards;
+     left: 1000px;
+     opacity: 0;
+     -webkit-animation: animateDocImage 1s forwards;
+}
+
+@keyframes animateDocImage {
+     0% {
+          left: 1000px;
+
+     }
+
+     70% {
+          opacity: 0;
+     }
+
+     100% {
+          left: 0px;
+          opacity: 1;
+     }
+}
+.doc-desc-section {
+     overflow-x: hidden;
+}
+.doc-desc {
+     position: relative;
+     animation: docDescAnimation 1s forwards;
+     right: 1000px;
+     opacity: 0;
+     -webkit-animation: docDescAnimation 1s forwards;
+}
+
+.fadeIn-r-container {
+     overflow-x: hidden;
+}
+.fadeIn-r {
+     position: relative;
+     animation: slideFadeInRight 1s forwards;
+     left: 1000px;
+     opacity: 0;
+     -webkit-animation: slideFadeInRight 1s forwards;
+}
+
+@keyframes docDescAnimation {
+     0% {
+          right: 1000px;
+
+     }
+
+     70% {
+          opacity: 0;
+     }
+
+     100% {
+          right: 0px;
+          opacity: 1;
+     }
+}
+
+@keyframes slideFadeInRight {
+     0% {
+          left: 1000px;
+
+     }
+
+     70% {
+          opacity: 0;
+     }
+
+     100% {
+          left: 0px;
+          opacity: 1;
+     }
+}
+
+.fadein-section {
+     opacity: 0;
+     animation: fadeInSectionAnimation 1s forwards;
+     -webkit-animation: fadeInSectionAnimation 1s forwards;
+}
+
+@keyframes fadeInSectionAnimation {
+     0% {
+          opacity: 0;
+     }
+
+     100% {
+          opacity: 1;
+     }
+}
+
+.form-container {
+
+     border-radius: 9px;
+     -webkit-border-radius: 9px;
+     -moz-border-radius: 9px;
+     -ms-border-radius: 9px;
+     -o-border-radius: 9px;
+     backdrop-filter: blur(4px);
+     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/**
+     Bootstrap overrides
+*/
+.pill {
+     padding: 9px 15px;
+     border-radius: 20px;
+     -webkit-border-radius: 20px;
+     -moz-border-radius: 20px;
+     -ms-border-radius: 20px;
+     -o-border-radius: 20px;
+}
+
+.pill-group select:first-child {
+     padding: 9px 15px;
+     border-radius: 20px 0px 0px 20px;
+     -webkit-border-radius: 20px 0px 0px 20px;
+     -moz-border-radius: 20px 0px 0px 20px;
+     -ms-border-radius: 20px 0px 0px 20px;
+     -o-border-radius: 20px 0px 0px 20px;
+}
+.pill-group input:last-child {
+     padding: 9px 15px;
+     border-radius: 0px 20px 20px 0px;
+     -webkit-border-radius: 0px 20px 20px 0px;
+     -moz-border-radius: 0px 20px 20px 0px;
+     -ms-border-radius: 0px 20px 20px 0px;
+     -o-border-radius: 0px 20px 20px 0px;
+}
+.doc-desc {
+     color: black;
+}
+.navbar {
+     background-color: #ffeff5;
+     border-bottom: 1px solid black;
+}
+
+.card
+
+{
+ border-color:black;
+
+}
+
+.card-title {
+     font-weight: bold;
+}
+
+/* create rotating animation */
+@keyframes rotating {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* apply animation to spinner */
+.rotating {
+     animation: rotating 36s linear infinite;
+}
+.navbar {
+     position: sticky;
+     top: 0;
+     z-index: 1000; /* Ensure it stays on top of other content */
+ }
+.pricing-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.feature-list li {
+    margin-bottom: 0.8rem;
+    color: #6c757d;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    border-radius: 20px;
+}
+
+.gradient-custom {
+    background: linear-gradient(135deg, #781fc0 0%, #9e3ad8 100%);
+}
